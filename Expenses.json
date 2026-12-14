@@ -1,9 +1,9 @@
 [
     {
-        "amount": 50.0,
-        "category": "train",
-        "description": "okey",
-        "date": "04-12-2026 07:54 PM"
+        "amount": 5.0,
+        "category": "bus travel",
+        "description": "gotta be useful for travel",
+        "date": "14-12-2026 09:28 PM"
     },
     {
         "amount": 50.0,
